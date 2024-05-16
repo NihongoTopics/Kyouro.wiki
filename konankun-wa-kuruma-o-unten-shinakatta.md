@@ -1,11 +1,14 @@
-Hepburn: 
+### Hepburn 
+konankun wa kuruma o unten shinakatta. 
 
-&emsp; konankun wa kuruma o unten shinakatta. 
+### Kyouro
+ˈkonannkunn hȧ kurumaˈ wo unntennˈˎ sıˈnakatta. 
 
-Kyouro: 
+### Translation
+Conan didn’t drive the car. 
 
-&emsp; ˈkonannkunn hȧ kurumaˈ wo unntennˈˎ sıˈnakatta. 
+### Intended version 
+5.1
 
-Translation:
-
-&emsp; Conan didn’t drive the car. 
+### Source
+Proposing a new romanization of Japanese (book), p. joyance. 
