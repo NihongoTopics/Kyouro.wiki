@@ -5,3 +5,7 @@ Hepburn:
 Kyouro: 
 
 &emsp; ˈkonannkunn hȧ kurumaˈ wo unntennˈˎ sıˈnakatta. 
+
+Translation:
+
+&emsp; Conan didn’t drive the car. 
