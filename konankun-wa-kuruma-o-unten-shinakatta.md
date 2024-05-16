@@ -4,4 +4,4 @@ Hepburn:
 
 Kyouro: 
 
-&emsp; ˈkonannkunn hȧ kurumaˈ wo unntennˈ sıˈnakatta. 
+&emsp; ˈkonannkunn hȧ kurumaˈ wo unntennˈˎ sıˈnakatta. 
