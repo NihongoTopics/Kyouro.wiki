@@ -1,0 +1,7 @@
+Hepburn: 
+
+&emsp; konankun wa kuruma o unten shinakatta. 
+
+Kyouro: 
+
+&emsp; ˈkonannkunn hȧ kurumaˈ wo unntennˈ sıˈnakatta. 
